@@ -237,23 +237,25 @@ const Dashboard = () => {
       <GridBackground />
 
       {/* --- HUD HEADER --- */}
-      <header className="absolute top-0 left-0 right-0 z-30 p-8 flex justify-between items-start pointer-events-none">
-        <div className="pointer-events-auto flex items-center gap-5">
-          <div className="relative group">
-            <div className="absolute inset-0 bg-pink-600/30 blur-xl group-hover:bg-pink-600/50 transition-all duration-500 rounded-full" />
-            <div className="relative w-14 h-14 flex items-center justify-center border border-pink-500/30 bg-slate-900/50 backdrop-blur-md rounded-full shadow-[0_0_20px_rgba(236,72,153,0.2)]">
-              <Heart className="text-pink-500 fill-pink-500/10" size={28} />
-            </div>
-          </div>
-          <div>
-            <h1 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-100 to-cyan-400 tracking-wider" style={{ fontFamily: 'Montserrat, sans-serif', textShadow: '0 0 20px rgba(6,182,212,0.3)' }}>
-              HEART FOR WIDOWS
-            </h1>
-            <div className="flex items-center gap-2 text-xs text-cyan-400 tracking-[0.3em] uppercase font-bold mt-1">
-              <Globe size={12} /> Global Command Network
-            </div>
-          </div>
-        </div>
+<header className="absolute top-0 left-0 right-0 z-30 p-8 flex justify-between items-start pointer-events-none">
+  <div className="pointer-events-auto flex items-center gap-4">
+    <div className="relative group">
+      <div className="absolute inset-0 bg-pink-600/30 blur-xl group-hover:bg-pink-600/50 transition-all duration-500 rounded-full" />
+      <img 
+        src='/images/logo.png' 
+        alt='Heart for Widows Logo' 
+        className="relative w-24 h-24 object-contain"
+      />
+    </div>
+    <div>
+      <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-100 to-cyan-400 tracking-wider" style={{ fontFamily: 'Montserrat, sans-serif', textShadow: '0 0 20px rgba(6,182,212,0.3)' }}>
+        HEART FOR WIDOWS
+      </h1>
+      <div className="flex items-center gap-2 text-xs text-cyan-400 tracking-[0.3em] uppercase font-bold mt-1">
+        <Globe size={12} /> Global Command Network
+      </div>
+    </div>
+  </div>
 
         <div className="pointer-events-auto text-right">
           <div className="font-mono text-4xl font-light text-white tabular-nums tracking-widest" style={{ textShadow: '0 0 15px rgba(255,255,255,0.4)' }}>
